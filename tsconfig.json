@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/product/[id]/page.jsx", "app/gopy/page.jsx", "app/product/page.jsx", "app/login/page.tsx", "app/register/page.tsx"  ],
   "exclude": ["node_modules"]
 }

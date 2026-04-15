@@ -1,0 +1,882 @@
+{
+  "danh_muc": [
+    {
+      "id_dm": 1,
+      "name": "Áo",
+      "id": "224e"
+    },
+    {
+      "id_dm": 2,
+      "name": "Quần",
+      "id": "1319"
+    },
+    {
+      "id_dm": 3,
+      "name": "Phụ kiện",
+      "id": "0626"
+    },
+    {
+      "id": "62fe",
+      "id_dm": 4,
+      "name": "Giay"
+    }
+  ],
+  "san_pham": [
+    {
+      "id_sp": 1,
+      "id_dm": 1,
+      "ten_sp": "Áo Sweatshirt Nam Track Life Nỉ",
+      "hinh_anh": "/images/aokhoaccobe.png",
+      "mo_ta": "Áo Sweatshirt Nam Track Life Nỉ Bộ Trơn Cổ Bẻ là sự lựa chọn hoàn hảo cho phong cách năng động, trẻ trung. Chất liệu nỉ cao cấp, mềm mại và giữ ấm tốt.",
+      "gia_ban": 129000,
+      "gia_goc": 200000,
+      "giam_gia": 29,
+      "id": "1"
+    },
+    {
+      "id_sp": 2,
+      "id_dm": 1,
+      "ten_sp": "Áo Khoác Gió Nam Sport đẹp vãi ò",
+      "hinh_anh": "/images/aokhoacgio.png",
+      "mo_ta": "Áo khoác gió nam thể thao, chống nước tốt, thích hợp cho hoạt động ngoài trời.",
+      "gia_ban": 180000,
+      "id": "2"
+    },
+    {
+      "id_sp": 3,
+      "id_dm": 1,
+      "ten_sp": "Áo Khoác Nỉ Nam Rally Zip",
+      "hinh_anh": "/images/aophonggiunhiet.png",
+      "mo_ta": "Áo khoác nỉ nam có khóa kéo, phong cách năng động, giữ ấm tốt.",
+      "gia_ban": 118000,
+      "id": "3"
+    },
+    {
+      "id_sp": 4,
+      "id_dm": 1,
+      "ten_sp": "Áo Polo Thể Thao Nam",
+      "hinh_anh": "/images/aopolo1.png",
+      "mo_ta": "Áo polo thể thao nam, thiết kế trẻ trung, chất liệu thoáng mát.",
+      "gia_ban": 150000,
+      "id": "4"
+    },
+    {
+      "id_sp": 5,
+      "id_dm": 1,
+      "ten_sp": "Áo Thun Basic Nam",
+      "hinh_anh": "/images/aobombernam.png",
+      "mo_ta": "Áo thun basic nam, form chuẩn, dễ phối đồ, chất liệu cotton 100%.",
+      "gia_ban": 160000,
+      "id": "5"
+    },
+    {
+      "id_sp": 6,
+      "id_dm": 1,
+      "ten_sp": "Áo Khoác Bomber Nam",
+      "hinh_anh": "/images/aokhoaccobe2.jpg",
+      "mo_ta": "Áo khoác bomber nam phong cách street style, chất liệu dù cao cấp.",
+      "gia_ban": 320000,
+      "id": "6"
+    },
+    {
+      "id_sp": 9,
+      "id_dm": 2,
+      "ten_sp": "Quần Jean Slim Fit",
+      "hinh_anh": "../images/quanau1.png",
+      "mo_ta": "Quần jean nam slim fit, chất liệu denim cao cấp, bền đẹp.",
+      "gia_ban": 290000,
+      "id": "11"
+    },
+    {
+      "id_sp": 11,
+      "id_dm": 2,
+      "ten_sp": "Quần Jean Slim Fit",
+      "hinh_anh": "/images/quanau1.png",
+      "mo_ta": "Quần jean nam slim fit, chất liệu denim cao cấp, bền đẹp.",
+      "gia_ban": 290000,
+      "id": "9"
+    },
+    {
+      "id_sp": 10,
+      "id_dm": 2,
+      "ten_sp": "Quần Short Thể Thao",
+      "hinh_anh": "/images/quanshort1.png",
+      "mo_ta": "Quần short thể thao nam, thoáng mát, thấm hút mồ hôi tốt.",
+      "gia_ban": 350000,
+      "id": "10"
+    },
+    {
+      "id": "8180",
+      "id_sp": 12,
+      "id_dm": 1,
+      "ten_sp": "Áo sơ mi",
+      "hinh_anh": "/images/1776043525773-aosomi.png",
+      "mo_ta": "áo vãi mềm đẹp",
+      "gia_ban": 190000
+    },
+    {
+      "id": "7bb8",
+      "id_sp": 13,
+      "id_dm": 4,
+      "ten_sp": "áo polo",
+      "hinh_anh": "/images/1776222544584-anhsv.jpg",
+      "mo_ta": "đẹp",
+      "gia_ban": 199000
+    }
+  ],
+  "chi_tiet_sp": [
+    {
+      "id_chitietsp": 1,
+      "id_sp": 1,
+      "size": "M",
+      "gia_ban": 129000,
+      "id": "c9a4",
+      "so_luong_kho": 50,
+      "mau_sac": "Đen"
+    },
+    {
+      "id_chitietsp": 2,
+      "id_sp": 1,
+      "size": "L",
+      "gia_ban": 129000,
+      "so_luong_kho": 45,
+      "mau_sac": "Đen",
+      "id": "809f"
+    },
+    {
+      "id_chitietsp": 3,
+      "id_sp": 1,
+      "size": "XL",
+      "gia_ban": 129000,
+      "so_luong_kho": 30,
+      "mau_sac": "Đen",
+      "id": "b92d"
+    },
+    {
+      "id_chitietsp": 4,
+      "id_sp": 2,
+      "size": "M",
+      "gia_ban": 180000,
+      "so_luong_kho": 35,
+      "mau_sac": "Xanh",
+      "id": "0689"
+    },
+    {
+      "id_chitietsp": 5,
+      "id_sp": 2,
+      "size": "L",
+      "gia_ban": 180000,
+      "so_luong_kho": 40,
+      "mau_sac": "Xanh",
+      "id": "c522"
+    },
+    {
+      "id_chitietsp": 6,
+      "id_sp": 3,
+      "size": "M",
+      "gia_ban": 118000,
+      "so_luong_kho": 59,
+      "mau_sac": "Xám",
+      "id": "b5a9"
+    },
+    {
+      "id_chitietsp": 7,
+      "id_sp": 4,
+      "size": "L",
+      "gia_ban": 150000,
+      "so_luong_kho": 25,
+      "mau_sac": "Trắng",
+      "id": "721c"
+    },
+    {
+      "id_chitietsp": 8,
+      "id_sp": 5,
+      "size": "M",
+      "gia_ban": 160000,
+      "so_luong_kho": 70,
+      "mau_sac": "Đen",
+      "id": "cab9"
+    },
+    {
+      "id_chitietsp": 9,
+      "id_sp": 6,
+      "size": "L",
+      "gia_ban": 320000,
+      "so_luong_kho": 20,
+      "mau_sac": "Đen",
+      "id": "a7c2"
+    },
+    {
+      "id_chitietsp": 10,
+      "id_sp": 7,
+      "size": "M",
+      "gia_ban": 299000,
+      "so_luong_kho": 55,
+      "mau_sac": "Xám",
+      "id": "0a1c"
+    },
+    {
+      "id_chitietsp": 11,
+      "id_sp": 8,
+      "size": "L",
+      "gia_ban": 245000,
+      "so_luong_kho": 40,
+      "mau_sac": "Trắng",
+      "id": "0eb4"
+    },
+    {
+      "id_chitietsp": 12,
+      "id_sp": 9,
+      "size": "30",
+      "gia_ban": 290000,
+      "so_luong_kho": 35,
+      "mau_sac": "Xanh đậm",
+      "id": "ae06"
+    },
+    {
+      "id_chitietsp": 13,
+      "id_sp": 10,
+      "size": "M",
+      "gia_ban": 350000,
+      "so_luong_kho": 45,
+      "mau_sac": "Đen",
+      "id": "bb94"
+    },
+    {
+      "id_chitietsp": 14,
+      "id_sp": 11,
+      "size": "30",
+      "gia_ban": 275000,
+      "so_luong_kho": 50,
+      "mau_sac": "Be",
+      "id": "2ab4"
+    },
+    {
+      "id_chitietsp": 15,
+      "id_sp": 12,
+      "size": "L",
+      "gia_ban": 195000,
+      "so_luong_kho": 60,
+      "mau_sac": "Xám",
+      "id": "129f"
+    }
+  ],
+  "user": [
+    {
+      "id_user": 1,
+      "ho_ten": "Nguyễn Văn A",
+      "sdt": "0987654321",
+      "email": "nguyenvana@gmail.com",
+      "mat_khau": "123456",
+      "vai_tro": "khach_hang",
+      "id": "330e"
+    },
+    {
+      "id_user": 3,
+      "ho_ten": "Trần Thị B",
+      "sdt": "0912345678",
+      "email": "tranthib@gmail.com",
+      "mat_khau": "123456",
+      "vai_tro": "khach_hang",
+      "id": "7d4e"
+    },
+    {
+      "id_user": 4,
+      "ho_ten": "Hồ Đông",
+      "email": "hungnguyen33210@gmail.com",
+      "mat_khau": "123456",
+      "sdt": "0985279317",
+      "vai_tro": "khach_hang",
+      "id": "acf7"
+    },
+    {
+      "id_user": 5,
+      "ho_ten": "Hồ Đông",
+      "email": "vudong060306@gmail.com",
+      "mat_khau": "123456",
+      "sdt": "0985279317",
+      "vai_tro": "khach_hang",
+      "id": "65d9"
+    },
+    {
+      "id_user": 6,
+      "ho_ten": "Hồ Duy",
+      "email": "duy@gmail.com",
+      "mat_khau": "111111",
+      "sdt": "0985279317",
+      "vai_tro": "admin",
+      "id": "e81b"
+    },
+    {
+      "id_user": 99,
+      "ho_ten": "Admin System",
+      "sdt": "0900000000",
+      "email": "admin@ldboutique.vn",
+      "mat_khau": "admin123",
+      "vai_tro": "admin",
+      "id": "8641"
+    },
+    {
+      "id_user": 7,
+      "ho_ten": "Hồ Đông",
+      "email": "dong@gmail.com",
+      "mat_khau": "111111",
+      "sdt": "0985279317",
+      "vai_tro": "khach_hang",
+      "id": "7cb6"
+    },
+    {
+      "id": "c579",
+      "id_user": 100,
+      "ho_ten": "Hồ Đông",
+      "email": "dongv@gmail.com",
+      "mat_khau": "111111",
+      "sdt": "0985279319",
+      "vai_tro": "khach_hang"
+    },
+    {
+      "id": "abd1",
+      "id_user": 104,
+      "ho_ten": "Hồ Đông",
+      "email": "dong111@gmail.com",
+      "mat_khau": "111111",
+      "sdt": "0985279317",
+      "vai_tro": "khach_hang"
+    },
+    {
+      "id": "6741",
+      "id_user": 105,
+      "ho_ten": "Hồ Duy",
+      "email": "Abc111@gmail.com",
+      "mat_khau": "Abc@1234",
+      "sdt": "0985279317",
+      "vai_tro": "khach_hang"
+    },
+    {
+      "id": "18d9",
+      "id_user": 106,
+      "ho_ten": "Đông",
+      "email": "dong123@gmail.com",
+      "mat_khau": "123456",
+      "sdt": "0373725524",
+      "vai_tro": "khach_hang"
+    },
+    {
+      "id": "1a75",
+      "id_user": 107,
+      "ho_ten": "lo a",
+      "email": "dong12@gmail.com",
+      "mat_khau": "111111",
+      "sdt": "0985279311",
+      "vai_tro": "khach_hang"
+    },
+    {
+      "id": "bfae",
+      "id_user": 108,
+      "ho_ten": "dong",
+      "email": "123@gmail.com",
+      "mat_khau": "111111",
+      "sdt": "0966199221",
+      "vai_tro": "khach_hang"
+    },
+    {
+      "id": "88de",
+      "id_user": 109,
+      "ho_ten": "Cường",
+      "email": "cuong123@gmail.com",
+      "mat_khau": "222222",
+      "sdt": "0966199221",
+      "vai_tro": "khach_hang"
+    }
+  ],
+  "don_hang": [
+    {
+      "id_donhang": 1,
+      "id_user": 1,
+      "ngay_dat": "2026-01-20",
+      "tong_tien": 639000,
+      "dia_chi_nhan": "123 Nguyễn Văn Linh, Q7, TP.HCM",
+      "trang_thai": "Đã xác nhận / Đang chuẩn bị hàng",
+      "sdt_nhan": "0987654321",
+      "id": "1"
+    },
+    {
+      "id": "1aa2",
+      "id_donhang": 39,
+      "id_user": 6,
+      "ngay_dat": "2026-02-22",
+      "tong_tien": 190000,
+      "dia_chi_nhan": "Bình Định",
+      "sdt_nhan": "0985279317",
+      "note": "Ship:standard Payment:cod by Hồ Duy <duy@gmail.com>",
+      "trang_thai": "Giao hàng thành công"
+    },
+    {
+      "id": "f5d7",
+      "id_donhang": 40,
+      "id_user": 7,
+      "ngay_dat": "2026-02-25",
+      "tong_tien": 210000,
+      "dia_chi_nhan": "Bình Định",
+      "sdt_nhan": "0985279317",
+      "note": "Ship:standard Payment:cod by Hồ Đông <dong@gmail.com>",
+      "trang_thai": "Đã xác nhận / Đang chuẩn bị hàng"
+    },
+    {
+      "id": "90f9",
+      "id_donhang": 41,
+      "id_user": 7,
+      "ngay_dat": "2026-02-25",
+      "tong_tien": 159000,
+      "dia_chi_nhan": "81 lê lai",
+      "sdt_nhan": "0985279317",
+      "note": "Ship:standard Payment:cod by Hồ Đông <dong@gmail.com>",
+      "trang_thai": "Đã xác nhận / Đang chuẩn bị hàng"
+    },
+    {
+      "id": "c786",
+      "id_donhang": 42,
+      "id_user": 7,
+      "ngay_dat": "2026-02-25",
+      "tong_tien": 640000,
+      "dia_chi_nhan": "81 lê lai",
+      "sdt_nhan": "0985279317",
+      "note": "Ship:standard Payment:cod by Hồ Đông <dong@gmail.com>",
+      "trang_thai": "Đã bàn giao cho đơn vị vận chuyển"
+    },
+    {
+      "id": "bead",
+      "id_donhang": 43,
+      "id_user": 5,
+      "ngay_dat": "2026-03-29",
+      "tong_tien": 210000,
+      "dia_chi_nhan": "81 trần bá giao",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Đã hủy",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com>",
+      "cancel_request": false,
+      "cancel_prev_status": "Đã xác nhận / Đang chuẩn bị hàng",
+      "cancel_note": ""
+    },
+    {
+      "id": "941f",
+      "id_donhang": 44,
+      "id_user": 5,
+      "ngay_dat": "2026-03-30",
+      "tong_tien": 328000,
+      "dia_chi_nhan": "91 lê lợi",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Giao hàng thành công",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com> | 11h"
+    },
+    {
+      "id": "aea9",
+      "id_donhang": 45,
+      "id_user": 5,
+      "ngay_dat": "2026-03-30",
+      "tong_tien": 210000,
+      "dia_chi_nhan": "91 lê lợi",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Giao hàng thành công",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com> | 11h"
+    },
+    {
+      "id": "4cf3",
+      "id_donhang": 46,
+      "id_user": 5,
+      "ngay_dat": "2026-03-30",
+      "tong_tien": 210000,
+      "dia_chi_nhan": "61/20/2",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Giao hàng thành công",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com> | 12h"
+    },
+    {
+      "id": "1654",
+      "id_donhang": 47,
+      "id_user": 109,
+      "ngay_dat": "2026-03-30",
+      "tong_tien": 720000,
+      "dia_chi_nhan": "91 thanh ",
+      "sdt_nhan": "0966199221",
+      "trang_thai": "Đã xác nhận / Đang chuẩn bị hàng",
+      "note": "Ship:standard Payment:cod by Cường <cuong123@gmail.com> | 11h"
+    },
+    {
+      "id": "9d7f",
+      "id_donhang": 48,
+      "id_user": 5,
+      "ngay_dat": "2026-04-08",
+      "tong_tien": 277000,
+      "dia_chi_nhan": "phong tấn phước lộc",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Chờ xác nhận",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com> | 11h"
+    },
+    {
+      "id": "bcc0",
+      "id_donhang": 49,
+      "id_user": 5,
+      "ngay_dat": "2026-04-10",
+      "tong_tien": 298000,
+      "dia_chi_nhan": "61/20/02 nguyễn thị kiểu",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Chờ xác nhận",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com> | 12h"
+    },
+    {
+      "id": "b24e",
+      "id_donhang": 50,
+      "id_user": 5,
+      "ngay_dat": "2026-04-13",
+      "tong_tien": 300000,
+      "dia_chi_nhan": "bình định",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Chờ xác nhận",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com> | Voucher:GIAM50K | 13h"
+    },
+    {
+      "id": "c1f4",
+      "id_donhang": 51,
+      "id_user": 99,
+      "ngay_dat": "2026-04-15",
+      "tong_tien": 166000,
+      "dia_chi_nhan": "81/TRẦN BÁ ",
+      "sdt_nhan": "0900000000",
+      "trang_thai": "Chờ xác nhận",
+      "note": "Ship:standard Payment:cod by Admin System <admin@ldboutique.vn> | Voucher:CAMONQUYKHACH121 | 11H"
+    },
+    {
+      "id": "7b86",
+      "id_donhang": 52,
+      "id_user": 5,
+      "ngay_dat": "2026-04-15",
+      "tong_tien": 130300,
+      "dia_chi_nhan": "81/trần bá",
+      "sdt_nhan": "0985279317",
+      "trang_thai": "Giao hàng thành công",
+      "note": "Ship:standard Payment:cod by Hồ Đông <vudong060306@gmail.com> | Voucher:CAMONQUYKHACH121 | 11h"
+    }
+  ],
+  "chi_tiet_don_hang": [
+    {
+      "id_ctdh": 1,
+      "id_donhang": 1,
+      "id_chitietsp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000,
+      "id": "1"
+    },
+    {
+      "id_ctdh": 2,
+      "id_donhang": 1,
+      "id_chitietsp": 4,
+      "so_luong": 2,
+      "gia_ban": 180000,
+      "id": "2"
+    },
+    {
+      "id_ctdh": 3,
+      "id_donhang": 1,
+      "id_chitietsp": 7,
+      "so_luong": 1,
+      "gia_ban": 150000,
+      "id": "3"
+    },
+    {
+      "id": "75c7",
+      "id_ctdh": 4,
+      "id_donhang": 27,
+      "id_sp": 3,
+      "id_chitietsp": 6,
+      "so_luong": 1,
+      "gia_ban": 118000
+    },
+    {
+      "id": "0d6b",
+      "id_ctdh": 5,
+      "id_donhang": 28,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "2e75",
+      "id_ctdh": 6,
+      "id_donhang": 29,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "f83b",
+      "id_ctdh": 7,
+      "id_donhang": 30,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "f182",
+      "id_ctdh": 8,
+      "id_donhang": 31,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "6a17",
+      "id_ctdh": 9,
+      "id_donhang": 32,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "c0d7",
+      "id_ctdh": 10,
+      "id_donhang": 33,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "a1cc",
+      "id_ctdh": 11,
+      "id_donhang": 34,
+      "id_sp": 3,
+      "so_luong": 1,
+      "gia_ban": 118000
+    },
+    {
+      "id": "9070",
+      "id_ctdh": 12,
+      "id_donhang": 35,
+      "id_sp": 10,
+      "so_luong": 1,
+      "gia_ban": 350000
+    },
+    {
+      "id": "658d",
+      "id_ctdh": 13,
+      "id_donhang": 36,
+      "id_sp": 2,
+      "so_luong": 2,
+      "gia_ban": 180000
+    },
+    {
+      "id": "fb9e",
+      "id_ctdh": 14,
+      "id_donhang": 37,
+      "id_sp": 1,
+      "id_chitietsp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "cd0d",
+      "id_ctdh": 15,
+      "id_donhang": 38,
+      "id_sp": 5,
+      "so_luong": 1,
+      "gia_ban": 160000
+    },
+    {
+      "id": "f36e",
+      "id_ctdh": 16,
+      "id_donhang": 39,
+      "id_sp": 5,
+      "so_luong": 1,
+      "gia_ban": 160000
+    },
+    {
+      "id": "1d48",
+      "id_ctdh": 17,
+      "id_donhang": 40,
+      "id_sp": 2,
+      "so_luong": 1,
+      "gia_ban": 180000
+    },
+    {
+      "id": "3f65",
+      "id_ctdh": 18,
+      "id_donhang": 41,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "8ee5",
+      "id_ctdh": 19,
+      "id_donhang": 42,
+      "id_sp": 9,
+      "so_luong": 1,
+      "gia_ban": 290000
+    },
+    {
+      "id": "6351",
+      "id_ctdh": 20,
+      "id_donhang": 42,
+      "id_sp": 10,
+      "so_luong": 1,
+      "gia_ban": 350000
+    },
+    {
+      "id": "bab7",
+      "id_ctdh": 21,
+      "id_donhang": 43,
+      "id_sp": 2,
+      "so_luong": 1,
+      "gia_ban": 180000
+    },
+    {
+      "id": "adf7",
+      "id_ctdh": 22,
+      "id_donhang": 44,
+      "id_sp": 2,
+      "so_luong": 1,
+      "gia_ban": 180000
+    },
+    {
+      "id": "f54e",
+      "id_ctdh": 23,
+      "id_donhang": 44,
+      "id_sp": 3,
+      "so_luong": 1,
+      "gia_ban": 118000
+    },
+    {
+      "id": "d1c0",
+      "id_ctdh": 24,
+      "id_donhang": 45,
+      "id_sp": 2,
+      "so_luong": 1,
+      "gia_ban": 180000
+    },
+    {
+      "id": "9c3d",
+      "id_ctdh": 25,
+      "id_donhang": 46,
+      "id_sp": 2,
+      "so_luong": 1,
+      "gia_ban": 180000
+    },
+    {
+      "id": "6631",
+      "id_ctdh": 26,
+      "id_donhang": 47,
+      "id_sp": 2,
+      "so_luong": 4,
+      "gia_ban": 180000
+    },
+    {
+      "id": "8638",
+      "id_ctdh": 27,
+      "id_donhang": 48,
+      "id_sp": 1,
+      "so_luong": 1,
+      "gia_ban": 129000
+    },
+    {
+      "id": "48a8",
+      "id_ctdh": 28,
+      "id_donhang": 48,
+      "id_sp": 3,
+      "so_luong": 1,
+      "gia_ban": 118000
+    },
+    {
+      "id": "286e",
+      "id_ctdh": 29,
+      "id_donhang": 49,
+      "id_sp": 3,
+      "so_luong": 1,
+      "gia_ban": 118000
+    },
+    {
+      "id": "15e9",
+      "id_ctdh": 30,
+      "id_donhang": 49,
+      "id_sp": 4,
+      "so_luong": 1,
+      "gia_ban": 150000
+    },
+    {
+      "id": "576a",
+      "id_ctdh": 31,
+      "id_donhang": 50,
+      "id_sp": 6,
+      "so_luong": 1,
+      "gia_ban": 320000
+    },
+    {
+      "id": "54bf",
+      "id_ctdh": 32,
+      "id_donhang": 51,
+      "id_sp": 5,
+      "so_luong": 1,
+      "gia_ban": 160000
+    },
+    {
+      "id": "d209",
+      "id_ctdh": 33,
+      "id_donhang": 52,
+      "id_sp": 3,
+      "so_luong": 1,
+      "gia_ban": 118000
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "v001",
+      "code": "WELCOME10",
+      "type": "percent",
+      "value": 10,
+      "minOrder": 0,
+      "expiresAt": "2026-12-31",
+      "status": "active",
+      "description": "Giảm 10% cho đơn hàng đầu tiên"
+    },
+    {
+      "id": "v002",
+      "code": "GIAM50K",
+      "type": "fixed",
+      "value": 50000,
+      "minOrder": 200000,
+      "expiresAt": "2026-06-30",
+      "status": "active",
+      "description": "Giảm 50,000đ cho đơn từ 200,000đ"
+    },
+    {
+      "id": "v003",
+      "code": "SUMMER20",
+      "type": "percent",
+      "value": 20,
+      "minOrder": 300000,
+      "expiresAt": "2026-05-01",
+      "status": "inactive",
+      "description": "Giảm 20% mùa hè"
+    },
+    {
+      "id": "8e8d",
+      "code": "CAMONQUYKHACH121",
+      "type": "percent",
+      "value": 15,
+      "minOrder": 1,
+      "expiresAt": "2026-12-31",
+      "status": "active",
+      "description": ""
+    },
+    {
+      "id": "728f",
+      "code": "THAYCUONGDEPTRAI",
+      "type": "percent",
+      "value": 50,
+      "minOrder": 1,
+      "expiresAt": "0006-10-02",
+      "status": "active",
+      "description": ""
+    }
+  ],
+  "reviews": []
+}
